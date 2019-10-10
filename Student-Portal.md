@@ -14,7 +14,7 @@ Future Students Don't copy our project! Try to do it on yourself, you can take i
 
 
 ## Key Features
-* **MEAN**
+**MEAN**
 * Signin
 * Signup
 * view courses
