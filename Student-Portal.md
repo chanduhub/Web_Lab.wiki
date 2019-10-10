@@ -34,6 +34,6 @@ Future Students Don't copy our project! Try to do it on yourself, you can take i
 
 ![https://github.com/chanduhub/Web_Lab/blob/master/Lab1/Documentation/SignUp.PNG](https://github.com/chanduhub/Web_Lab/blob/master/Lab1/Documentation/SignUp.PNG)
 
-   once the user gets logged in, you can view announcements page, to know whats going on in university!
+   Once the user gets logged in, you can view announcements page, to know whats going on in university!
 
 ![https://github.com/chanduhub/Web_Lab/blob/master/Lab1/Documentation/Announcements.PNG](https://github.com/chanduhub/Web_Lab/blob/master/Lab1/Documentation/Announcements.PNG)
