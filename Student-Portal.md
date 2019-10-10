@@ -39,4 +39,5 @@ Future Students Don't copy our project! Try to do it on yourself, you can take i
 ![https://github.com/chanduhub/Web_Lab/blob/master/Lab1/Documentation/Announcements.PNG](https://github.com/chanduhub/Web_Lab/blob/master/Lab1/Documentation/Announcements.PNG)
 
    Student can view his friends by Friends tab
+
 ![https://github.com/chanduhub/Web_Lab/blob/master/Lab1/Documentation/Friends%20Page.PNG](https://github.com/chanduhub/Web_Lab/blob/master/Lab1/Documentation/Friends%20Page.PNG)
