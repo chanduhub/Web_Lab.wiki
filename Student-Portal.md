@@ -9,3 +9,12 @@ Future Students Don't copy our project! Try to do it on yourself, you can take i
                      
                         An Angular based web app with MongoDB as backend!
 
+
+***
+
+
+## Key Features
+* Signin
+* Signup
+* view courses
+* Follow Friends
