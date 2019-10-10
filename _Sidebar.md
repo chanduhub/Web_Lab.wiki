@@ -1,1 +1,1 @@
-* Home[Hompage](https://github.com/chanduhub/Web-Programming-2019-Fall/wiki)
+* Home(https://github.com/chanduhub/Web-Programming-2019-Fall/wiki)
